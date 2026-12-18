@@ -65,7 +65,15 @@ $('#main').innerHTML=section(0,t('About Me','关于我'),t(
 section(1,t('Publications','学术论文'),list([...accepted.map(paper),...papers.map(paper)])+
 '<small class="footnote">* '+t('Corresponding author','通讯作者')+'</small>')+
 section(2,t('Research Project','科研项目'),list([research(project)]))+
-section(3,t('Honors & Awards','荣誉与奖项'),list(awards.map(award)));
+section(3,t('Honors & Awards','荣誉与奖项'),list(awards.map(award)))+
+'<section id="life">'+
+'<h2>'+t('Beyond Research','研究之外')+'</h2>'+
+'<p style="margin-top:12px;line-height:1.7;">'+
+t(
+'At home, I enjoy reading widely and playing video games. During my holidays, I love hiking in the mountains and traveling solo. I find great joy in these experiences.',
+'在家时，我喜欢广泛阅读，也喜欢玩电子游戏。假期里，我喜欢徒步登山，独自旅行，我很享受这些时光。'
+)+
+'</p></section>';
 $('#top').textContent=t('Back to top','返回顶部');$('#credit').textContent='© 2026 '+name;
 $('#close').ariaLabel=t('Close','关闭');
 theme();active();

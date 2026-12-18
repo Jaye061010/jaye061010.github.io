@@ -1,5 +1,5 @@
 /* Each bilingual pair is [English, 中文]. Leave the portrait and email empty to omit them. */
-const person={name:'Yu Ye',cn:'叶宇',portrait:'',email:'',orcid:'0009-0007-5664-5376',github:'Jaye061010'};
+const person={name:'Yu Ye',cn:'叶宇',portrait:'',email:'yeyu20061010@gmail.com',orcid:'0009-0007-5664-5376',github:'Jaye061010'};
 const papers=[
 {
  title:['Fundamental Diagram Modeling and Simulation of Mixed Traffic Flow Considering Functional Degradation','考虑功能退化的混合交通流基本图建模与仿真'],

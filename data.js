@@ -93,7 +93,7 @@ const researchExtra = {
     '我带领团队开发了面向海上无人机路径规划的地图条件扩散框架，实现了多策略航迹生成、安全修复与动态船舶避障。该项目在武汉理工大学举办的第十届全国高校智能交通创新与创业大赛中获得国家级三等奖。'
   ],
   images: [
-    'research1.jpg',
-    'research2.jpg'
+    'research1.png',
+    'research2.png'
   ]
 };

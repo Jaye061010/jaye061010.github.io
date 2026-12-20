@@ -87,3 +87,13 @@ const life = [
   'At home, I enjoy reading all kinds of books and playing video games. When I have time off, I love hiking in the mountains and traveling on my own.',
   '在家时，我喜欢读各类书籍，也喜欢玩电子游戏。到了假期，我喜欢徒步登山，也很享受一个人旅行的时光。'
 ];
+const researchExtra = {
+  description: [
+    'I led a team in developing a map-conditioned diffusion framework for maritime UAV path planning, enabling multi-strategy trajectory generation, safety repair, and dynamic vessel avoidance. Our project received the National Third Prize at the 10th National Collegiate Intelligent Transportation Innovation and Entrepreneurship Competition, held at Wuhan University of Technology.',
+    '我带领团队开发了面向海上无人机路径规划的地图条件扩散框架，实现了多策略航迹生成、安全修复与动态船舶避障。该项目在武汉理工大学举办的第十届全国高校智能交通创新与创业大赛中获得国家级三等奖。'
+  ],
+  images: [
+    'research1.jpg',
+    'research2.jpg'
+  ]
+};

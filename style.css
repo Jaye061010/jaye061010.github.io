@@ -66,3 +66,30 @@ dialog::backdrop{background:#14110c66}.dialogHead{justify-content:space-between}
 @media(max-width:830px){.contact .email{flex-basis:100%}.email .address{display:inline;margin-left:.5em}.contact{row-gap:10px}}
 @media(min-width:591px) and (max-width:830px){.sky{width:38%}}
 @media(max-width:390px){nav{font-size:.83rem;gap:4px}}
+.research-description {
+  margin-top: 18px;
+  margin-bottom: 16px;
+  line-height: 1.75;
+}
+
+.research-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 12px;
+  margin-bottom: 20px;
+}
+
+.research-gallery img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+@media (max-width: 600px) {
+  .research-gallery {
+    grid-template-columns: 1fr;
+  }
+}
